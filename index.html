@@ -1,0 +1,1808 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medentrix Global | Careers & Healthcare</title>
+
+<style>
+:root {
+  --navy: #123b65;
+  --blue: #1d5685;
+  --teal: #18a6a6;
+  --light: #f3f7fa;
+  --white: #ffffff;
+  --dark: #183044;
+  --grey: #667788;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--dark);
+  line-height: 1.6;
+  background: white;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+/* NAVIGATION */
+
+header {
+  background: white;
+  padding: 15px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 12px rgba(0,0,0,.07);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: .5px;
+}
+
+.logo span {
+  color: var(--teal);
+}
+
+.logo small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--grey);
+  font-weight: 600;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+}
+
+nav a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+nav a:hover {
+  color: var(--teal);
+}
+
+.apply-btn, .primary-btn {
+  background: var(--teal);
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.apply-btn:hover, .primary-btn:hover {
+  background: var(--navy);
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--navy);
+}
+
+/* COMMON */
+
+section {
+  padding: 85px 8%;
+  scroll-margin-top: 75px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.section-title h2 {
+  color: var(--navy);
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: var(--grey);
+  max-width: 650px;
+  margin: auto;
+}
+
+.tag {
+  color: var(--teal);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.light-bg {
+  background: var(--light);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 570px;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  background:
+  linear-gradient(90deg, rgba(8,35,65,.94), rgba(12,49,77,.65)),
+  url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1800")
+  center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.15;
+  margin: 15px 0 22px;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #e2edf4;
+  max-width: 580px;
+  margin-bottom: 28px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.secondary-btn {
+  border: 1px solid white;
+  color: white;
+  padding: 11px 22px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* COMPANY STATS */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  background: var(--navy);
+  color: white;
+  padding: 30px 8%;
+  text-align: center;
+}
+
+.stat h2 {
+  font-size: 32px;
+  color: #55d5cf;
+}
+
+.stat p {
+  font-size: 13px;
+}
+
+/* ABOUT */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.about-image img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-text h2 {
+  font-size: 34px;
+  color: var(--navy);
+  margin: 12px 0 18px;
+}
+
+.about-text p {
+  color: var(--grey);
+  margin-bottom: 16px;
+}
+
+/* VISION & MISSION */
+
+.vm-card {
+  padding: 35px;
+  background: white;
+  border-radius: 12px;
+  border-top: 4px solid var(--teal);
+  box-shadow: 0 5px 25px rgba(0,0,0,.05);
+}
+
+.vm-card .symbol {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.vm-card h3 {
+  font-size: 23px;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+/* VALUES */
+
+.value-card {
+  padding: 30px 22px;
+  background: white;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,.04);
+  transition: .3s;
+}
+
+.value-card:hover {
+  transform: translateY(-7px);
+}
+
+.value-card .symbol {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.value-card h3 {
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.value-card p {
+  color: var(--grey);
+  font-size: 14px;
+}
+
+/* CAREERS */
+
+.career-banner {
+  background:
+  linear-gradient(rgba(18,59,101,.9),rgba(18,59,101,.9)),
+  url("https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=1600")
+  center/cover;
+  text-align: center;
+  color: white;
+}
+
+.career-banner h2 {
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.career-banner p {
+  max-width: 700px;
+  margin: 0 auto 25px;
+  color: #e2edf4;
+}
+
+/* BENEFITS */
+
+.benefit-card {
+  padding: 27px;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #e5edf2;
+}
+
+.benefit-card .symbol {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.benefit-card h3 {
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.benefit-card p {
+  font-size: 14px;
+  color: var(--grey);
+}
+
+/* JOB SEARCH */
+
+.job-search {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 3px 15px rgba(0,0,0,.06);
+}
+
+.job-search input, .job-search select {
+  padding: 13px;
+  border: 1px solid #dce5ec;
+  border-radius: 5px;
+  flex: 1;
+  min-width: 0;
+  outline-color: var(--teal);
+}
+
+.job-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid #e2eaf0;
+  border-radius: 10px;
+  transition: .3s;
+}
+
+.job-card:hover {
+  border-color: var(--teal);
+  box-shadow: 0 8px 22px rgba(0,0,0,.06);
+}
+
+.job-card h3 {
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.job-meta {
+  color: var(--grey);
+  font-size: 13px;
+  margin: 6px 0;
+}
+
+.job-card p {
+  font-size: 14px;
+  color: var(--grey);
+  margin: 12px 0;
+}
+
+.job-type {
+  display: inline-block;
+  background: #e4f6f5;
+  color: #128783;
+  font-size: 11px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.job-card button {
+  margin-top: 12px;
+}
+
+/* DEPARTMENTS */
+
+.department {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.department img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.department div {
+  padding: 20px;
+}
+
+.department h3 {
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.department p {
+  color: var(--grey);
+  font-size: 14px;
+}
+
+/* CULTURE */
+
+.culture {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+}
+
+.culture img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.culture h2 {
+  font-size: 32px;
+  color: var(--navy);
+  margin: 12px 0;
+}
+
+.culture p {
+  color: var(--grey);
+  margin-bottom: 14px;
+}
+
+/* TESTIMONIALS */
+
+.testimonial {
+  background: white;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,.05);
+}
+
+.testimonial p {
+  font-style: italic;
+  color: var(--grey);
+  margin-bottom: 18px;
+}
+
+.testimonial h4 {
+  color: var(--navy);
+}
+
+.testimonial small {
+  color: var(--teal);
+}
+
+/* RECRUITMENT PROCESS */
+
+.process {
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  gap: 15px;
+}
+
+.process-card {
+  text-align: center;
+  padding: 20px 12px;
+}
+
+.process-card span {
+  background: var(--navy);
+  color: white;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  margin: auto auto 15px;
+  font-weight: bold;
+}
+
+.process-card h4 {
+  color: var(--navy);
+  margin-bottom: 7px;
+}
+
+.process-card p {
+  color: var(--grey);
+  font-size: 13px;
+}
+
+/* APPLICATION FORM */
+
+.form-container {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0,0,0,.07);
+}
+
+.form-container h3 {
+  color: var(--navy);
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.form-group.full {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--navy);
+}
+
+.form-group input, .form-group select,
+.form-group textarea {
+  padding: 12px;
+  border: 1px solid #dce5ec;
+  border-radius: 5px;
+  outline-color: var(--teal);
+  width: 100%;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-note {
+  font-size: 12px;
+  color: var(--grey);
+  margin: 14px 0;
+}
+
+/* FAQ */
+
+.faq-item {
+  background: white;
+  margin-bottom: 12px;
+  padding: 20px;
+  border-radius: 7px;
+  border: 1px solid #e5edf2;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: var(--navy);
+}
+
+.faq-item p {
+  margin-top: 12px;
+  color: var(--grey);
+  font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #0c2947;
+  color: white;
+  padding: 55px 8% 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 35px;
+  margin-bottom: 35px;
+}
+
+footer h3 {
+  margin-bottom: 15px;
+}
+
+footer p, footer a {
+  color: #c4d2de;
+  font-size: 14px;
+}
+
+footer a {
+  display: block;
+  margin-bottom: 9px;
+}
+
+footer a:hover {
+  color: #55d5cf;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #38516a;
+  font-size: 12px;
+  color: #b5c6d5;
+}
+
+/* MODAL */
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.65);
+  z-index: 2000;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal-content {
+  background: white;
+  width: 100%;
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 12px;
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.close {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 27px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+#successMessage {
+  display: none;
+  padding: 15px;
+  margin-top: 15px;
+  background: #e4f6f0;
+  color: #14734e;
+  border-radius: 6px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .process {
+    grid-template-columns: repeat(3,1fr);
+  }
+}
+
+@media(max-width: 700px) {
+  header {
+    padding: 15px 5%;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 22px;
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: 0 5px 10px rgba(0,0,0,.08);
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  .hero {
+    padding: 80px 7%;
+    min-height: 500px;
+  }
+
+  section {
+    padding: 60px 6%;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+  }
+
+  .about-content, .culture {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .job-search {
+    flex-direction: column;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title h2 {
+    font-size: 28px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <a href="#home" class="logo">
+    MEDENTRIX<span> GLOBAL</span>
+    <small>ADVANCING HEALTHCARE</small>
+  </a>
+
+  <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+  <nav id="navigation">
+    <a href="#home" onclick="closeMenu()">Home</a>
+    <a href="#about" onclick="closeMenu()">About Us</a>
+    <a href="#vision" onclick="closeMenu()">Our Purpose</a>
+    <a href="#values" onclick="closeMenu()">Our Values</a>
+    <a href="#culture" onclick="closeMenu()">Life at Medentrix</a>
+    <a href="#careers" onclick="closeMenu()">Careers</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+    <a href="#careers" class="apply-btn" onclick="closeMenu()">Join Our Team</a>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">WELCOME TO MEDENTRIX GLOBAL</span>
+
+    <h1>Healthcare Begins With People.</h1>
+
+    <p>
+      We are committed to advancing global healthcare through
+      innovation, scientific excellence and the power of people.
+      Build a meaningful career while making a difference in lives.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#careers" class="primary-btn">Explore Careers →</a>
+      <a href="#about" class="secondary-btn">Discover Our Company</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+
+<div class="stats">
+  <div class="stat">
+    <h2>15+</h2>
+    <p>Years of Vision</p>
+  </div>
+  <div class="stat">
+    <h2>2,500+</h2>
+    <p>Professionals</p>
+  </div>
+  <div class="stat">
+    <h2>20+</h2>
+    <p>Global Markets</p>
+  </div>
+  <div class="stat">
+    <h2>6</h2>
+    <p>Business Divisions</p>
+  </div>
+</div>
+
+<!-- ABOUT US -->
+
+<section id="about">
+  <div class="about-content">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1000"
+      alt="Pharmaceutical healthcare research">
+    </div>
+
+    <div class="about-text">
+      <span class="tag">ABOUT MEDENTRIX</span>
+      <h2>Building a Healthier Tomorrow Together</h2>
+
+      <p>
+        Medentrix Global is a fictional multinational pharmaceutical
+        organization dedicated to improving healthcare through
+        scientific research, pharmaceutical manufacturing and
+        innovative healthcare solutions.
+      </p>
+
+      <p>
+        We combine advanced technology, quality-driven processes
+        and talented professionals to deliver safe, reliable and
+        accessible healthcare solutions.
+      </p>
+
+      <p>
+        Our greatest strength is our people. We believe that an
+        empowered workforce creates innovation, excellence and
+        sustainable organizational growth.
+      </p>
+
+      <a href="#careers" class="primary-btn">Grow With Us →</a>
+    </div>
+  </div>
+</section>
+
+<!-- VISION & MISSION -->
+
+<section id="vision" class="light-bg">
+  <div class="section-title">
+    <span class="tag">OUR PURPOSE</span>
+    <h2>Vision & Mission</h2>
+    <p>Our purpose defines who we are and guides everything we do.</p>
+  </div>
+
+  <div class="grid">
+    <div class="vm-card">
+      <div class="symbol">🌍</div>
+      <h3>Our Vision</h3>
+      <p>
+        To become a globally trusted pharmaceutical organization
+        that transforms healthcare through innovation,
+        accessibility and excellence, creating a healthier future
+        for generations to come.
+      </p>
+    </div>
+
+    <div class="vm-card">
+      <div class="symbol">🎯</div>
+      <h3>Our Mission</h3>
+      <p>
+        To develop and deliver safe, effective and affordable
+        pharmaceutical solutions by combining scientific research,
+        advanced technology, ethical practices and talented people
+        who are passionate about improving lives.
+      </p>
+    </div>
+
+    <div class="vm-card">
+      <div class="symbol">🤝</div>
+      <h3>Our Commitment</h3>
+      <p>
+        To build an ethical, inclusive and growth-oriented workplace
+        where employees are empowered to innovate, collaborate,
+        develop their capabilities and contribute to society.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CORE VALUES -->
+
+<section id="values">
+  <div class="section-title">
+    <span class="tag">WHAT DEFINES US</span>
+    <h2>Our Core Values</h2>
+    <p>
+      Our values shape our decisions, our culture and our commitment
+      to patients, employees and communities.
+    </p>
+  </div>
+
+  <div class="grid">
+    <div class="value-card">
+      <div class="symbol">🤝</div>
+      <h3>Integrity</h3>
+      <p>
+        We believe in honesty, transparency, ethics and doing
+        what is right in every situation.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <div class="symbol">💡</div>
+      <h3>Innovation</h3>
+      <p>
+        We encourage creativity, research and continuous improvement
+        to create better healthcare solutions.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <div class="symbol">👥</div>
+      <h3>People First</h3>
+      <p>
+        We respect every individual and provide equal opportunities
+        for professional and personal growth.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <div class="symbol">🛡️</div>
+      <h3>Quality Excellence</h3>
+      <p>
+        We maintain high standards of safety, quality and reliability
+        across all our operations.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <div class="symbol">❤️</div>
+      <h3>Compassion</h3>
+      <p>
+        We put patients, employees and communities at the centre
+        of our actions.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <div class="symbol">🌱</div>
+      <h3>Accountability</h3>
+      <p>
+        We take ownership of our responsibilities and work towards
+        sustainable and responsible growth.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER BANNER -->
+
+<section class="career-banner">
+  <span class="tag">CAREERS AT MEDENTRIX</span>
+  <h2>Build Your Future. Make a Difference.</h2>
+
+  <p>
+    Your career is more than just a job. It is an opportunity to
+    contribute, learn, innovate and become part of something
+    meaningful. Join a team that believes in your potential.
+  </p>
+
+  <a href="#careers" class="primary-btn">Explore Opportunities →</a>
+</section>
+
+<!-- EMPLOYEE VALUE PROPOSITION -->
+
+<section id="benefits" class="light-bg">
+  <div class="section-title">
+    <span class="tag">EMPLOYEE VALUE PROPOSITION</span>
+    <h2>Why Work With Us?</h2>
+    <p>
+      We create an environment where people feel valued,
+      supported and motivated to achieve their best.
+    </p>
+  </div>
+
+  <div class="grid">
+    <div class="benefit-card">
+      <div class="symbol">📈</div>
+      <h3>Career Growth</h3>
+      <p>
+        Structured career progression, internal mobility
+        and leadership opportunities.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="symbol">📚</div>
+      <h3>Learning & Development</h3>
+      <p>
+        Technical training, professional development and
+        leadership programmes.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="symbol">🏥</div>
+      <h3>Health & Wellbeing</h3>
+      <p>
+        Health insurance, wellness initiatives and
+        employee assistance programmes.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="symbol">🏆</div>
+      <h3>Recognition & Rewards</h3>
+      <p>
+        Performance recognition, rewards and appreciation
+        for employee contributions.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="symbol">⚖️</div>
+      <h3>Work-Life Balance</h3>
+      <p>
+        Supportive workplace policies and a healthy
+        professional environment.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="symbol">🌈</div>
+      <h3>Diversity & Inclusion</h3>
+      <p>
+        Equal opportunities, respect and an inclusive
+        workplace for everyone.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- DEPARTMENTS -->
+
+<section id="departments">
+  <div class="section-title">
+    <span class="tag">OUR BUSINESS DIVISIONS</span>
+    <h2>Explore Our Departments</h2>
+    <p>
+      Discover different career paths across our pharmaceutical
+      and corporate functions.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <div class="department">
+      <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=700" alt="Research laboratory">
+      <div>
+        <h3>Research & Development</h3>
+        <p>Scientific research, drug development and innovation.</p>
+      </div>
+    </div>
+
+    <div class="department">
+      <img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?w=700" alt="Manufacturing">
+      <div>
+        <h3>Manufacturing & Production</h3>
+        <p>Pharmaceutical manufacturing and production operations.</p>
+      </div>
+    </div>
+
+    <div class="department">
+      <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=700" alt="Quality control">
+      <div>
+        <h3>Quality Assurance & Control</h3>
+        <p>Quality testing, regulatory compliance and assurance.</p>
+      </div>
+    </div>
+
+    <div class="department">
+      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=700" alt="Human resources">
+      <div>
+        <h3>Human Resources</h3>
+        <p>Talent acquisition, employee engagement and HR operations.</p>
+      </div>
+    </div>
+
+    <div class="department">
+      <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=700" alt="Sales and marketing">
+      <div>
+        <h3>Sales & Marketing</h3>
+        <p>Market development, customer relationships and sales.</p>
+      </div>
+    </div>
+
+    <div class="department">
+      <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=700" alt="Supply chain">
+      <div>
+        <h3>Supply Chain & Logistics</h3>
+        <p>Procurement, inventory management and distribution.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- LIFE AT MEDENTRIX -->
+
+<section id="culture" class="light-bg">
+  <div class="culture">
+    <div>
+      <span class="tag">OUR WORKPLACE CULTURE</span>
+      <h2>Life at Medentrix Global</h2>
+
+      <p>
+        At Medentrix Global, we believe that great organizations
+        are built by great people. We promote collaboration,
+        innovation, respect and continuous learning.
+      </p>
+
+      <p>
+        From team celebrations to professional development
+        programmes, we aim to create a workplace where every
+        employee feels included and motivated.
+      </p>
+
+      <p>
+        We encourage employees to share ideas, take ownership
+        and grow together as a team.
+      </p>
+
+      <a href="#careers" class="primary-btn">Become a Part of Us →</a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000"
+    alt="Employees collaborating">
+  </div>
+</section>
+
+<!-- JOB OPENINGS -->
+
+<section id="careers">
+  <div class="section-title">
+    <span class="tag">JOIN OUR TEAM</span>
+    <h2>Explore Career Opportunities</h2>
+    <p>
+      Find a role that matches your skills, interests and ambitions.
+      Your next opportunity starts here.
+    </p>
+  </div>
+
+  <div class="job-search">
+    <input type="text" id="jobSearch"
+    placeholder="Search by job title or keyword...">
+
+    <select id="departmentFilter">
+      <option value="">All Departments</option>
+      <option>Human Resources</option>
+      <option>Research & Development</option>
+      <option>Manufacturing</option>
+      <option>Quality Assurance</option>
+      <option>Sales & Marketing</option>
+      <option>Supply Chain</option>
+    </select>
+
+    <button class="primary-btn" onclick="filterJobs()">Search</button>
+  </div>
+
+  <div class="grid" id="jobList">
+
+    <div class="job-card" data-department="Human Resources">
+      <span class="job-type">Full Time</span>
+      <h3>HR Executive</h3>
+      <div class="job-meta">📍 Mumbai, Maharashtra</div>
+      <div class="job-meta">Department: Human Resources</div>
+      <p>
+        Support recruitment, onboarding, employee engagement,
+        attendance and HR operations.
+      </p>
+      <button class="primary-btn" onclick="openApplication('HR Executive')">
+        Apply Now →
+      </button>
+    </div>
+
+    <div class="job-card" data-department="Human Resources">
+      <span class="job-type">Full Time</span>
+      <h3>Talent Acquisition Specialist</h3>
+      <div class="job-meta">📍 Pune, Maharashtra</div>
+      <div class="job-meta">Department: Human Resources</div>
+      <p>
+        Manage sourcing, screening, interview coordination
+        and recruitment activities.
+      </p>
+      <button class="primary-btn" onclick="openApplication('Talent Acquisition Specialist')">
+        Apply Now →
+      </button>
+    </div>
+
+    <div class="job-card" data-department="Research & Development">
+      <span class="job-type">Full Time</span>
+      <h3>Research Associate</h3>
+      <div class="job-meta">📍 Hyderabad, Telangana</div>
+      <div class="job-meta">Department: Research & Development</div>
+      <p>
+        Support pharmaceutical research, laboratory activities
+        and product development.
+      </p>
+      <button class="primary-btn" onclick="openApplication('Research Associate')">
+        Apply Now →
+      </button>
+    </div>
+
+    <div class="job-card" data-department="Quality Assurance">
+      <span class="job-type">Full Time</span>
+      <h3>Quality Assurance Executive</h3>
+      <div class="job-meta">📍 Ahmedabad, Gujarat</div>
+      <div class="job-meta">Department: Quality Assurance</div>
+      <p>
+        Assist in quality documentation, audits and
+        pharmaceutical compliance.
+      </p>
+      <button class="primary-btn" onclick="openApplication('Quality Assurance Executive')">
+        Apply Now →
+      </button>
+    </div>
+
+    <div class="job-card" data-department="Manufacturing">
+      <span class="job-type">Full Time</span>
+      <h3>Production Supervisor</h3>
+      <div class="job-meta">📍 Baddi, Himachal Pradesh</div>
+      <div class="job-meta">Department: Manufacturing</div>
+      <p>
+        Coordinate manufacturing activities, production targets
+        and workforce operations.
+      </p>
+      <button class="primary-btn" onclick="openApplication('Production Supervisor')">
+        Apply Now →
+      </button>
+    </div>
+
+    <div class="job-card" data-department="Sales & Marketing">
+      <span class="job-type">Full Time</span>
+      <h3>Medical Sales Representative</h3>
+      <div class="job-meta">📍 Delhi, India</div>
+      <div class="job-meta">Department: Sales & Marketing</div>
+      <p>
+        Develop customer relationships, promote products
+        and support business growth.
+      </p>
+      <button class="primary-btn" onclick="openApplication('Medical Sales Representative')">
+        Apply Now →
+      </button>
+    </div>
+
+    <div class="job-card" data-department="Supply Chain">
+      <span class="job-type">Full Time</span>
+      <h3>Supply Chain Executive</h3>
+      <div class="job-meta">📍 Mumbai, Maharashtra</div>
+      <div class="job-meta">Department: Supply Chain</div>
+      <p>
+        Coordinate inventory, procurement and pharmaceutical
+        distribution activities.
+      </p>
+      <button class="primary-btn" onclick="openApplication('Supply Chain Executive')">
+        Apply Now →
+      </button>
+    </div>
+
+    <div class="job-card" data-department="Human Resources">
+      <span class="job-type">Full Time</span>
+      <h3>HR Operations Specialist</h3>
+      <div class="job-meta">📍 Bengaluru, Karnataka</div>
+      <div class="job-meta">Department: Human Resources</div>
+      <p>
+        Manage employee records, HRIS, payroll coordination
+        and employee lifecycle processes.
+      </p>
+      <button class="primary-btn" onclick="openApplication('HR Operations Specialist')">
+        Apply Now →
+      </button>
+    </div>
+
+    <div class="job-card" data-department="Research & Development">
+      <span class="job-type">Full Time</span>
+      <h3>Clinical Research Associate</h3>
+      <div class="job-meta">📍 Mumbai, Maharashtra</div>
+      <div class="job-meta">Department: Research & Development</div>
+      <p>
+        Support clinical research coordination, study documentation
+        and research compliance.
+      </p>
+      <button class="primary-btn" onclick="openApplication('Clinical Research Associate')">
+        Apply Now →
+      </button>
+    </div>
+
+  </div>
+
+  <p id="noJobs" style="display:none;text-align:center;margin-top:25px;color:#667788;">
+    No matching vacancies found. Try another search.
+  </p>
+</section>
+
+<!-- RECRUITMENT PROCESS -->
+
+<section class="light-bg" id="process">
+  <div class="section-title">
+    <span class="tag">HOW WE HIRE</span>
+    <h2>Our Recruitment Process</h2>
+    <p>
+      We follow a transparent and structured hiring process
+      to identify the right talent.
+    </p>
+  </div>
+
+  <div class="process">
+    <div class="process-card">
+      <span>01</span>
+      <h4>Application</h4>
+      <p>Submit your application and resume.</p>
+    </div>
+
+    <div class="process-card">
+      <span>02</span>
+      <h4>Screening</h4>
+      <p>Our recruitment team reviews your profile.</p>
+    </div>
+
+    <div class="process-card">
+      <span>03</span>
+      <h4>Interview</h4>
+      <p>Participate in relevant interview rounds.</p>
+    </div>
+
+    <div class="process-card">
+      <span>04</span>
+      <h4>Assessment</h4>
+      <p>Complete role-specific assessments if required.</p>
+    </div>
+
+    <div class="process-card">
+      <span>05</span>
+      <h4>Onboarding</h4>
+      <p>Welcome to the Medentrix family!</p>
+    </div>
+  </div>
+</section>
+
+<!-- EMPLOYEE TESTIMONIALS -->
+
+<section id="testimonials">
+  <div class="section-title">
+    <span class="tag">EMPLOYEE EXPERIENCES</span>
+    <h2>Our People. Our Strength.</h2>
+    <p>Stories that reflect our workplace culture and values.</p>
+  </div>
+
+  <div class="grid">
+    <div class="testimonial">
+      <p>
+        "The learning opportunities and supportive environment
+        have helped me grow professionally. I feel encouraged
+        to contribute new ideas."
+      </p>
+      <h4>Employee A</h4>
+      <small>HR Executive</small>
+    </div>
+
+    <div class="testimonial">
+      <p>
+        "Working with a collaborative team has made my experience
+        rewarding. Every day brings a new opportunity to learn."
+      </p>
+      <h4>Employee B</h4>
+      <small>Research Associate</small>
+    </div>
+
+    <div class="testimonial">
+      <p>
+        "I appreciate the focus on quality, teamwork and
+        professional development. It is motivating to work
+        towards a meaningful purpose."
+      </p>
+      <h4>Employee C</h4>
+      <small>Quality Assurance Executive</small>
+    </div>
+  </div>
+</section>
+
+<!-- APPLICATION FORM -->
+
+<section class="light-bg" id="application">
+  <div class="section-title">
+    <span class="tag">TAKE THE NEXT STEP</span>
+    <h2>Start Your Career With Us</h2>
+    <p>
+      Interested in joining our team? Submit your details
+      and our recruitment team can review your application.
+    </p>
+  </div>
+
+  <div class="form-container">
+    <h3>Job Application Form</h3>
+
+    <form id="applicationForm">
+
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label for="fullname">Full Name *</label>
+          <input type="text" id="fullname" required
+          placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" required
+          placeholder="Enter your email">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Mobile Number *</label>
+          <input type="tel" id="phone" required
+          pattern="[0-9]{10}" maxlength="10"
+          placeholder="10-digit mobile number">
+        </div>
+
+        <div class="form-group">
+          <label for="position">Position Applied For *</label>
+          <select id="position" required>
+            <option value="">Select Position</option>
+            <option>HR Executive</option>
+            <option>Talent Acquisition Specialist</option>
+            <option>Research Associate</option>
+            <option>Quality Assurance Executive</option>
+            <option>Production Supervisor</option>
+            <option>Medical Sales Representative</option>
+            <option>Supply Chain Executive</option>
+            <option>HR Operations Specialist</option>
+            <option>Clinical Research Associate</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="experience">Experience *</label>
+          <select id="experience" required>
+            <option value="">Select Experience</option>
+            <option>Fresher</option>
+            <option>0-1 Years</option>
+            <option>1-3 Years</option>
+            <option>3-5 Years</option>
+            <option>5+ Years</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="location">Current Location *</label>
+          <input type="text" id="location" required
+          placeholder="Enter your city">
+        </div>
+
+        <div class="form-group full">
+          <label for="resume">Upload Resume (PDF/DOC/DOCX) *</label>
+          <input type="file" id="resume" required
+          accept=".pdf,.doc,.docx">
+        </div>
+
+        <div class="form-group full">
+          <label for="message">Why do you want to join Medentrix Global?</label>
+          <textarea id="message" rows="4"
+          placeholder="Tell us briefly about yourself..."></textarea>
+        </div>
+
+      </div>
+
+      <p class="form-note">
+        By submitting this form, you consent to the use of
+        your information for recruitment purposes.
+      </p>
+
+      <button type="submit" class="primary-btn">
+        Submit Application →
+      </button>
+
+      <div id="successMessage">
+        Thank you! Your application has been recorded in this demo.
+        Please note that it has not been sent to an actual HR team.
+      </div>
+
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+
+<section id="faq">
+  <div class="section-title">
+    <span class="tag">CANDIDATE SUPPORT</span>
+    <h2>Frequently Asked Questions</h2>
+  </div>
+
+  <div style="max-width:850px;margin:auto;">
+
+    <details class="faq-item">
+      <summary>How can I apply for a job at Medentrix Global?</summary>
+      <p>
+        Visit our Careers section, explore the available positions,
+        select a suitable role and complete the job application form.
+      </p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Does Medentrix Global hire freshers?</summary>
+      <p>
+        Yes. We aim to provide opportunities to fresh graduates
+        through entry-level positions and suitable training programmes.
+      </p>
+    </details>
+
+    <details class="faq-item">
+      <summary>What is the recruitment process?</summary>
+      <p>
+        Our recruitment process generally includes application,
+        resume screening, interviews, assessments where applicable
+        and onboarding.
+      </p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can I apply for more than one position?</summary>
+      <p>
+        Candidates may apply for multiple suitable positions
+        depending on their qualifications and experience.
+      </p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Does the company provide learning opportunities?</summary>
+      <p>
+        Yes. Our proposed employee development programmes include
+        technical training, skill development and leadership learning.
+      </p>
+    </details>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="light-bg">
+  <div class="section-title">
+    <span class="tag">GET IN TOUCH</span>
+    <h2>Connect With Us</h2>
+    <p>
+      Have questions about careers or opportunities?
+      We would love to hear from you.
+    </p>
+  </div>
+
+  <div class="grid">
+    <div class="benefit-card">
+      <div class="symbol">📍</div>
+      <h3>Head Office</h3>
+      <p>Mumbai, Maharashtra, India</p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="symbol">✉️</div>
+      <h3>Careers Email</h3>
+      <p>careers@medentrixglobal.example</p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="symbol">🌐</div>
+      <h3>Website</h3>
+      <p>www.medentrixglobal.example</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="footer-grid">
+
+    <div>
+      <h3 style="font-size:24px;">MEDENTRIX GLOBAL</h3>
+      <p>
+        Advancing Healthcare. Empowering Lives.
+      </p>
+      <p style="margin-top:15px;">
+        Building a healthier tomorrow through innovation,
+        scientific excellence and people-focused growth.
+      </p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#about">About Us</a>
+      <a href="#vision">Vision & Mission</a>
+      <a href="#values">Our Values</a>
+      <a href="#culture">Life at Medentrix</a>
+      <a href="#careers">Careers</a>
+    </div>
+
+    <div>
+      <h3>Career Opportunities</h3>
+      <a href="#departments">Our Departments</a>
+      <a href="#benefits">Employee Benefits</a>
+      <a href="#process">Hiring Process</a>
+      <a href="#application">Apply Now</a>
+      <a href="#faq">FAQs</a>
+    </div>
+
+  </div>
+
+  <div class="copyright">
+    © 2026 Medentrix Global. All Rights Reserved.
+    <br>
+    Fictional company website created for demonstration purposes.
+  </div>
+</footer>
+
+<!-- APPLICATION MODAL -->
+
+<div class="modal" id="applicationModal">
+  <div class="modal-content">
+    <button class="close" onclick="closeApplication()">×</button>
+    <h2 style="color:#123b65;margin-bottom:10px;">
+      Apply for this Position
+    </h2>
+    <p style="color:#667788;margin-bottom:20px;">
+      Complete the application form below to apply.
+    </p>
+    <p id="selectedPosition"
+    style="color:#18a6a6;font-weight:bold;margin-bottom:15px;"></p>
+    <button class="primary-btn" onclick="goToForm()">
+      Continue to Application Form →
+    </button>
+  </div>
+</div>
+
+<script>
+
+// MOBILE MENU
+
+function toggleMenu() {
+  document.getElementById("navigation").classList.toggle("active");
+}
+
+function closeMenu() {
+  document.getElementById("navigation").classList.remove("active");
+}
+
+// JOB FILTER
+
+function filterJobs() {
+  const search = document.getElementById("jobSearch")
+    .value.toLowerCase();
+
+  const department = document.getElementById("departmentFilter")
+    .value;
+
+  const cards = document.querySelectorAll(".job-card");
+  let visible = 0;
+
+  cards.forEach(card => {
+    const title = card.querySelector("h3").innerText.toLowerCase();
+    const dept = card.dataset.department;
+
+    const matchSearch = title.includes(search) ||
+      dept.toLowerCase().includes(search);
+
+    const matchDepartment = !department ||
+      dept === department;
+
+    if (matchSearch && matchDepartment) {
+      card.style.display = "block";
+      visible++;
+    } else {
+      card.style.display = "none";
+    }
+  });
+
+  document.getElementById("noJobs").style.display =
+    visible === 0 ? "block" : "none";
+}
+
+document.getElementById("jobSearch").addEventListener(
+  "input", filterJobs
+);
+
+document.getElementById("departmentFilter").addEventListener(
+  "change", filterJobs
+);
+
+// APPLY NOW MODAL
+
+function openApplication(position) {
+  document.getElementById("selectedPosition").innerText =
+    "Selected Position: " + position;
+
+  document.getElementById("position").value = position;
+
+  document.getElementById("applicationModal").style.display =
+    "flex";
+}
+
+function closeApplication() {
+  document.getElementById("applicationModal").style.display =
+    "none";
+}
+
+function goToForm() {
+  closeApplication();
+  document.getElementById("application").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+// APPLICATION FORM DEMO
+
+document.getElementById("applicationForm").addEventListener(
+  "submit", function(event) {
+
+    event.preventDefault();
+
+    const resume = document.getElementById("resume").files[0];
+
+    if (resume) {
+      const allowed = /\.(pdf|doc|docx)$/i;
+
+      if (!allowed.test(resume.name)) {
+        alert("Please upload a PDF, DOC or DOCX resume.");
+        return;
+      }
+
+      if (resume.size > 5 * 1024 * 1024) {
+        alert("Resume size should not exceed 5 MB.");
+        return;
+      }
+    }
+
+    document.getElementById("successMessage").style.display =
+      "block";
+
+    document.getElementById("applicationForm").reset();
+
+    document.getElementById("successMessage").scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+  }
+);
+
+// CLOSE MODAL WHEN CLICKING OUTSIDE
+
+window.addEventListener("click", function(event) {
+  const modal = document.getElementById("applicationModal");
+
+  if (event.target === modal) {
+    closeApplication();
+  }
+});
+
+</script>
+
+</body>
+</html>
